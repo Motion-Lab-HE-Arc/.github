@@ -2,7 +2,7 @@
 
 The HE-Arc Motion-Lab is a state-of-the-art technological space dedicated to the capture and 3D analysis of human movement within the HE-Arc Engineering school in St-Imier.
 
-https://www.he-arc.ch/ingenierie/innovation-labs/motion-lab/
+More informations : https://www.he-arc.ch/ingenierie/innovation-labs/motion-lab/
 
 ### Contacts
 
