@@ -1,4 +1,15 @@
-## Hi there 👋
+# Motion-Lab @ HE-Arc
+
+The HE-Arc Motion-Lab is a state-of-the-art technological space dedicated to the capture and 3D analysis of human movement within the HE-Arc Engineering school in St-Imier.
+
+https://www.he-arc.ch/ingenierie/innovation-labs/motion-lab/
+
+### Contacts
+
+For any collaboration, service or information requests, please feel free to contact the Motion-Lab @ HE-Arc team:
+
+Motion-Lab @ HE-Arc : ING.motion-lab@he-arc.ch <br>
+Prof. Benoit Le Callennec (Director of the Motion-Lab @ HE-Arc): benoit.lecallennec@he-arc.ch
 
 <!--
 
